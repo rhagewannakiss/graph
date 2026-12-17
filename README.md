@@ -1,6 +1,6 @@
 # ***Graph***
 
-> *Assignment for the course "Introduction to Compilers" DREC 25/26*
+> *Assignment for the course "Theory and Practice of Compiler Development" DREC 25/26*
 
 ### Description
 
